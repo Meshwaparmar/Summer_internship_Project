@@ -1,0 +1,11 @@
+Date,Category,Amount,Type,Description
+"01-05-2025			",Salary,39900,Income,Monthly Income
+"02-05-2025				",Food,10000,Expense,Home Grosscery
+"03-05-2025				",Rent,3500,Income,Shop rent
+"02-01-2025				",medicine,3000,Expense,Hospital bills
+,,,,
+,,,,
+,,,,
+2025-06-01,Rent,20000.0,Expense,Monthly Rent of shop
+2025-02-01,Rent,20222.0,,
+2025-02-12,Salary,202222,Income,NON
